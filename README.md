@@ -32,10 +32,10 @@
 | [BoostNet](https://999.boostnet1.com/register?code=ROAg7RzM) | 海外入口中转 | **49 元 / 200G** | 79 元/月 400G；200 元/年 20G/月 | 暂无 | 2025 | 暂无 |
 | [云界线](https://shasl.yunjie162.lol/#/?code=Xt0iy4Qa) | 中转、专线 | **19.88 元 / 100G** | 24.88 元/月 150G；38.88 元/月 300G；96 元/年 60G/月 | 暂无 | — | 首单 8 折 `yjx888` |
 | [飞兔云](https://飞兔云.site/index.html?register=C0ZvbxgX) | 中转、专线 | 9.9 元 / 118G | 29.9 元 / 100G | 暂无 | 2023-09 | 暂无 |
-| [NanoCloud](https://edu.360buyimg.men/auth/register?code=1PhiI0Pi) | 直连 | 1 元 / 100G | 无 | **50G 试用** | 2024-03 | 暂无 |
-| [EF Network](https://666.subef.top/#/login?code=ArQFWeH9) | 中转 | 9.9 元 / 100G | 49 元 / 350G | 暂无 | 2024-02 | 新用户 `80off`，续费 `90off` |
+| [NanoCloud](https://edu.360buyimg.men/auth/register?code=1PhiI0Pi) | 直连 | 2 元 / 100G | 无 | **50G 试用** | 2024-03 | 暂无 |
+| [EF Network](https://666.subef.top/#/login?code=ArQFWeH9) | 中转 | 9.9 元 / 100G | 49 元 / 350G | 暂无 | 2024-02 | 八五折优惠码：**ef666** 截止到 2027.01.04 00:00 |
 | [一分机场](https://xn--4gqx1hgtfdmt.com/#/register?code=UqrLKhbN) | 直连 | 2 元 / 100G | 11.88 元 / 100G | 暂无 | 2023-02 | 暂无 |
-| [良心云](https://xn--9kqz23b19z.com/#/register?code=GZScPc3e) | 直连 | 2 元 / 100G | 无 | 暂无 | 2023-09 | 暂无 |
+| [良心云](https://xn--9kqz23b19z.com/#/register?code=GZScPc3e) | 直连 | 2 元 / 100G | 无 | 暂无 | 2023-09 | 七折优惠券： **元旦LXY** 截止到2027.01.02 |
 | [Nowhere Network](https://dashboard.nowhere.best/#/register?code=2tqUmjKH) | 直连 | 18 元/年（每月 128G） | 26 元 / 500G | 暂无 | 2026-08 | 暂无 |
 
 ---
@@ -66,7 +66,7 @@
 - **注意**：老牌中转（2023-09 开业），无新用户免费试用；入门档流量不大，重度用户需选高档位。
 - **实测数据**：12-11 探针在线 **69/71**，平均延迟 259.6ms；佛山联通 / 杭州移动 / 深圳电信多轮测速已归档。📊 [完整实测报告](https://speed.20261917.xyz/feitu/)
 
-### 4. NanoCloud —— 极致低价直连 + 50G 试用（¥1 / 100G）
+### 4. NanoCloud —— 极致低价直连 + 50G 试用（¥2 / 100G）
 
 - **官网**：[注册入口](https://edu.360buyimg.men/auth/register?code=1PhiI0Pi)
 - **套餐**：月付 1 元 / 100G；无不限时套餐；注册可领 **50G 免费试用**。
